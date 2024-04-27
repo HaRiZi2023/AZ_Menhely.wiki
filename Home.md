@@ -1,2 +1,2 @@
 Android Doc:
-[Documentation](https://github.com/HaRiZi2023/AZ_Menhely/Android/AnimalRescue/doc/index.html)
+[Documentation](file:///C:/Users/hanya/Desktop/VizsgaMunka/AZ_Menhely/Android/AnimalRescue/doc/com/example/animalrescue/package-summary.html)
