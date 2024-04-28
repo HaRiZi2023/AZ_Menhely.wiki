@@ -1,5 +1,9 @@
 # Backend alkalmazás fejlesztői weboldala
 
+Az applikációk fejlesztésében kulcsfontosságú szerepet töltött be a Backend, és az adatbázis kapcsolat fejlesztése. 
+Stabilitást, hatékonyságot és biztonságot adott. 
+Mindemellett rugalmasan kezelhetővé teszi a növekvő mennyiségű adatot és a felhasználói forgalmat.
+
 ## Table of Contents
 
 - [README](#readme)
