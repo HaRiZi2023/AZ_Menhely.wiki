@@ -1,5 +1,8 @@
 #Adatmodell
 
+Az adatbázis hatékony kezelése és optimalizálása lehetővé teszi a rendszer gyors működését és a felhasználói élmény javítását. 
+Az adatbázist a Backend Laravell 11 keretrendszer segítésével hoztuk létre. Az adatbázis felépítése az alábbi adatmodell szemlélteti:
+
 ![dbmodel](https://github.com/HaRiZi2023/AZ_Menhely/assets/127030468/5605a56b-d171-4bf9-b185-ae5bd524fb05)
 
 ## Users
