@@ -1,1 +1,21 @@
-A
+# Android alkalmazás fejlesztői weboldala
+
+## README
+
+Ajánljuk, hogy olvassa el az Android tárhelyrész README.md fájlját, amely tartalmazza a projekt általános áttekintését és további fontos információkat.
+
+* [README.md](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/Android/README.md)
+
+## JavaDoc
+
+Az Android Studioba beépített Javadoc funkció és a JavaDoc kommentek segítségével generált Fejlesztői dokumentáció.
+
+* [Javadoc](https://github.com/HaRiZi2023/AZ_Menhely/Android/AnimalRescue/doc/index.html)
+
+## Tesztprotokoll
+
+* Tesztprotokoll
+
+## Felhasználói kézikönyv
+
+* Felhasználói kézikönyv
