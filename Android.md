@@ -5,7 +5,7 @@
 - [README](#readme)
 - [JavaDoc](#JavaDoc)
 - [Tesztprotokoll](#tesztprotokoll)
-- [Felhasználói kézikönyv](#usersmanual)
+- [Felhasználói kézikönyv](#felhasználói kézikönyv)
 
 ## README
 
