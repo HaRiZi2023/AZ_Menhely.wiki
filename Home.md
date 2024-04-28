@@ -9,11 +9,11 @@ Ezek az oldalak részletes útmutatót biztosítanak a projekt konfigurálásáh
 
 Kérjük, használja az alábbi wiki oldalakat a további információk eléréséhez:
 
-* Adatmodell
-* Android
-* Backend
-* Desktop
-* Frontend
+* [Adatbázis modell](https://github.com/HaRiZi2023/AZ_Menhely/wiki/Adatmodell)
+* [Android](https://github.com/HaRiZi2023/AZ_Menhely/wiki/Android)
+* [Backend](https://github.com/HaRiZi2023/AZ_Menhely/wiki/Backend)
+* [Desktop](https://github.com/HaRiZi2023/AZ_Menhely/wiki/Desktop)
+* [Frontend](https://github.com/HaRiZi2023/AZ_Menhely/wiki/Frontend)
 
 ## README
 
