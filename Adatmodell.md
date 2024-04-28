@@ -31,4 +31,21 @@ Bejelentett állatok adatait tárolja
 
 ## Guests
 
+- **id:** 
+- **g_name:** 
+- **g_chip:** 
+- **g_species:** 
+- **g_gender:** 
+- **g_in_date:** 
+- **g_in_place:**
+- **g_out_date:** 
+- **g_adoption:** 
+- **g_other:** 
+- **g_image:** 
+
 ## Adoptions
+
+- **id:** 
+- **a_date:** 
+- **g_name:** 
+- **u_name:** 
