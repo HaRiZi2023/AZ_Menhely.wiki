@@ -5,7 +5,7 @@
 - [README](#readme)
 - [JavaDoc](#JavaDoc)
 - [Tesztprotokoll](#tesztprotokoll)
-- [Felhasználói kézikönyv](#felhasználói kézikönyv)
+- [Kézikönyv](#kézikönyv)
 
 ## README
 
@@ -25,6 +25,6 @@ Az Android Studioba beépített Javadoc funkció és a JavaDoc kommentek segíts
 
 * [Tesztprotokoll](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/Android/testprotocol.pdf)
 
-## Felhasználói kézikönyv
+## Kézikönyv
 
 * [Felhasználói kézikönyv](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/Android/users_manual_handbook.pdf)
