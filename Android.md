@@ -1,5 +1,12 @@
 # Android alkalmazás fejlesztői weboldala
 
+## Table of Contents
+
+- [README](#readme)
+- [JavaDoc](#JavaDoc)
+- [Tesztprotokoll](#tesztprotokoll)
+- [Felhasználói kézikönyv](#usersmanual)
+
 ## README
 
 Ajánljuk, hogy olvassa el az Android tárhelyrész README.md fájlját, amely tartalmazza a projekt általános áttekintését és további fontos információkat.
