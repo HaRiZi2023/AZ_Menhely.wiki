@@ -14,7 +14,7 @@ Az Android Studioba beépített Javadoc funkció és a JavaDoc kommentek segíts
 
 ## Tesztprotokoll
 
-* Tesztprotokoll
+* [Tesztprotokoll](https://github.com/HaRiZi2023/AZ_Menhely/Android/testprotocol.pdf)
 
 ## Felhasználói kézikönyv
 
