@@ -10,7 +10,7 @@ Ajánljuk, hogy olvassa el az Android tárhelyrész README.md fájlját, amely t
 
 Az Android Studioba beépített Javadoc funkció és a JavaDoc kommentek segítségével generált Fejlesztői dokumentáció.
 
-* [Javadoc](https://github.com/HaRiZi2023/AZ_Menhely/Android/AnimalRescue/doc/index.html)
+* [Javadoc](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/Android/AnimalRescue/doc/index.html)
 
 ## Tesztprotokoll
 
@@ -18,4 +18,4 @@ Az Android Studioba beépített Javadoc funkció és a JavaDoc kommentek segíts
 
 ## Felhasználói kézikönyv
 
-* Felhasználói kézikönyv
+* [Felhasználói kézikönyv](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/Android/users_manual_handbook.pdf)
