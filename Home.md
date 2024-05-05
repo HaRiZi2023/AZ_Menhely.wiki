@@ -21,6 +21,6 @@ A fentebb elérhető wiki oldalain kívül ajánljuk, hogy olvassa el az A-Z Ál
 
 [Projekt Readme.md](https://github.com/HaRiZi2023/AZ_Menhely/blob/main/README.md)
 
-Köszönjük, hogy érdeklődik az A-z Állatmenhely projekt iránt.
+Köszönjük, hogy érdeklődik az A-Z Állatmenhely projekt iránt.
 Reméljük, hogy hasznosnak találja a rendelkezésre bocsátott információkat és sikeresen tudja használni az alkalmazásunkat.
 
